@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #a8fbd3;
+}
+h1 {
+  width: fit-content;
+  padding: 20px;
+  box-sizing: border-box;
+  border-radius: 16px;
+  background-color: #31326f;
+  color: white;
+  transition: 500ms;
+  cursor: pointer;
+  &:hover {
+    transform: scale(1.2);
+    color: #31326f;
+    background-color: white;
+  }
+  &.notFound {
+    background-color: crimson;
+    color: white;
+    &:hover {
+      transform: scale(1.2);
+      color: red;
+      background-color: black;
+    }
+  }
+}
